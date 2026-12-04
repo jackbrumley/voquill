@@ -94,6 +94,7 @@ nix = "0.31.1"
 gtk = "0.18"
 gdk = "0.18"
 gtk-layer-shell = { version = "0.8.2", features = ["v0_6"] }
+webkit2gtk-sys = "2.0"
 arboard = { version = "3.6.1", features = ["wayland-data-control"] }
 ksni = { version = "0.3.7", default-features = false, features = ["tokio"] }
 
