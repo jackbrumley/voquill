@@ -32,7 +32,7 @@ Voquill is a **private, offline-first, system-wide dictation app** for Linux and
 
 ### Audio & Devices
 
-- **Audio file transcription** — Drag-and-drop or file picker. Supports WAV, MP3, M4A, OGG, FLAC via symphonia (pure Rust decoding). Full diarization and post-processing pipeline.
+- **Audio file transcription** — Drag-and-drop or file picker. Supports WAV, MP3, M4A, Ogg Vorbis, Ogg Opus (`.opus` or `.ogg`), and FLAC. Full diarization and post-processing pipeline.
 - **Noise reduction** — Spectral gating via Python runner (noisereduce). Configurable strength. Runs before transcription.
 - **Microphone & Playback device selection** — Choose your input microphone and output playback device independently.
 - **Mic test & live metering** — Record, playback, and adjust input sensitivity with live volume metering.

@@ -92,7 +92,7 @@ export function HomePage({
         multiple: false,
         filters: [{
           name: 'Audio',
-          extensions: ['wav', 'mp3', 'm4a', 'ogg', 'flac'],
+          extensions: ['wav', 'mp3', 'm4a', 'ogg', 'opus', 'flac'],
         }],
       });
       if (selected) {
