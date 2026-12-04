@@ -6195,6 +6195,7 @@ dependencies = [
  "tokio-tungstenite",
  "tokio-util",
  "uuid",
+ "webkit2gtk-sys",
  "whisper-rs",
  "windows",
  "winreg 0.55.0",
