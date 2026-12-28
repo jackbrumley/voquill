@@ -67,6 +67,14 @@ jobs:
         working-directory: src-tauri
         run: cargo test
 
+      # Types on a real X server, so it needs a virtual display of its own.
+      - name: X11 typing test
+        if: runner.os == 'Linux'
+        working-directory: src-tauri
+        run: |
+          sudo apt-get install -y --no-install-recommends xvfb
+          xvfb-run -a cargo test no_key_stays_pressed_after_typing -- --ignored
+
       # /bin/bash on macOS is bash 3.2, the version users' installs run under.
       - name: Check installer script syntax
         if: runner.os != 'Windows'
